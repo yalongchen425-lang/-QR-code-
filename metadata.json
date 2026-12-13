@@ -1,0 +1,6 @@
+{
+  "name": "智慧 QR Code 報到系統",
+  "description": "採用 Material 3 Expressive 風格設計的現代化 QR Code 掃描與報到管理系統，支援相機選取、音效反饋、Google 試算表同步與報到歷程記錄。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
